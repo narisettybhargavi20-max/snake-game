@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake Radio",
+  "description": "A dark neon styled Snake game combined with a 3-track AI music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
